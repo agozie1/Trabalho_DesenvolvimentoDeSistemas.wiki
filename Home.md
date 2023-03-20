@@ -17,4 +17,4 @@
 6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).
       <br>Resposta: Dificuldade ou mau funcionamento do software, seja na não identificação ou na visualização dos erros.
 
-![Diagrama](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/diagrama.png?raw=true)
+![Imagem Diagrama](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/WhatsApp%20Image%202023-03-20%20at%2010.16.19.jpeg)
