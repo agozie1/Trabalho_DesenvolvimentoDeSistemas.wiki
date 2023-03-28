@@ -17,8 +17,7 @@ guarda-chuvas, prazos de aluguel bem definidos e cálculo dos custos.
 6. Dados incorretos dos clientes, cálculo errado das cobranças e erro dos
 prazos.
 
-Inicialmente o usuário deve acessar nosso site caso queira alugar um guarda-chuva. O cliente irá fazer a entrada com seus dados cadastrais e nosso sistema de banco de dados irá analisar se há ou não cadastro do usuário, caso já tenha cadastro, ele será transferido para confirmar seus dados e em seguida fazer o registro do aluguel do guarda-chuva, escolhendo o modelo do objeto e marcando a data de retirada e devolução do mesmo.
-Caso o cliente não tenha cadastro, ele irá realizar, preenchendo com seus dados e seguir o mesmo processo.
+![Especificação Caso de Uso](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/asdasds2.png)
 
 
 ![Imagem Diagrama](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/WhatsApp%20Image%202023-03-27%20at%2010.49.08.jpeg)
