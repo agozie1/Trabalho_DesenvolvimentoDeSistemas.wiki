@@ -21,7 +21,7 @@ Inicialmente o usuário deve acessar nosso site caso queira alugar um guarda-chu
 Caso o cliente não tenha cadastro, ele irá realizar, preenchendo com seus dados e seguir o mesmo processo.
 
 
-![Imagem Diagrama](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/WhatsApp%20Image%202023-03-27%20at%2010.49.08.jpeg)
+![Imagem Diagrama](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/Diagrama.jpeg)
 
 ![Especificação Caso de Uso](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/ESPECIFICAC%CC%A7A%CC%83O%20DE%20CASO%20DE%20USO%201.png)
 
