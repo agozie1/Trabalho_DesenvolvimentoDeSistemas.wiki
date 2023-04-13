@@ -27,5 +27,5 @@ Caso o cliente não tenha cadastro, ele irá realizar, preenchendo com seus dado
 
 ![Especificação Caso de Uso](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/ESPECIFICAC%CC%A7A%CC%83O%20DE%20CASO%20DE%20USO%202.png)
 
-![](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/asdasdas3.png)
+![Diagrama de Classe](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/Diagrama%20de%20classe.jpeg)
 
