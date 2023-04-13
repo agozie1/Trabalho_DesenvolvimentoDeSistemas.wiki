@@ -23,7 +23,9 @@ Caso o cliente não tenha cadastro, ele irá realizar, preenchendo com seus dado
 
 ![Imagem Diagrama](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/WhatsApp%20Image%202023-03-27%20at%2010.49.08.jpeg)
 
-![Especificação Caso de Uso](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/asdasds2.png)
+![Especificação Caso de Uso](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/ESPECIFICAC%CC%A7A%CC%83O%20DE%20CASO%20DE%20USO%201.png)
+
+![Especificação Caso de Uso](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/ESPECIFICAC%CC%A7A%CC%83O%20DE%20CASO%20DE%20USO%202.png)
 
 ![](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/asdasdas3.png)
 
