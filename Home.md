@@ -29,3 +29,5 @@ Caso o cliente não tenha cadastro, ele irá realizar, preenchendo com seus dado
 
 ![Diagrama de Classe](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/Diagrama%20de%20classe.jpeg)
 
+![](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/PrintCaptura.PNG)
+
