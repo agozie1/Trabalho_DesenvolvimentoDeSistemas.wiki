@@ -33,3 +33,5 @@ Caso o cliente não tenha cadastro, ele irá realizar, preenchendo com seus dado
 
 ![](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/TG5.jpeg)
 
+![TG6](https://github.com/agozie1/Trabalho_DesenvolvimentoDeSistemas/blob/main/TG6.jpeg)
+
